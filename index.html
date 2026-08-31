@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Rital ❤️</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #ffdce8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+}
+
+.page {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+h1 {
+    color: #d92d7a;
+    font-size: 42px;
+    margin: 0 0 30px;
+    line-height: 1.5;
+}
+
+.photo {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin-bottom: 30px;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.3s ease;
+}
+
+/* نفس الحجم في البداية */
+#yes {
+    background: #008f00;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 60px;
+    padding: 0;
+    border-radius: 10px;
+}
+
+#no {
+    background: #ff0000;
+    color: white;
+    font-size: 20px;
+    width: 100px;
+    height: 60px;
+    padding: 0;
+    border-radius: 10px;
+}
+
+#page2 {
+    display: none;
+}
+
+#page2 h1 {
+    margin-bottom: 25px;
+}
+
+.heart {
+    font-size: 55px;
+    margin-bottom: 25px;
+    animation: heartbeat 1s infinite;
+}
+
+@keyframes heartbeat {
+
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 28px;
+    }
+
+    .photo {
+        width: 250px;
+        height: 250px;
+    }
+
+    #yes {
+        font-size: 20px;
+        width: 100px;
+        height: 60px;
+        padding: 0;
+    }
+
+}
+
+</style>
+</head>
+
+
+<body>
+
+
+<!-- الصفحة الأولى -->
+
+<div class="page" id="page1">
+
+    <h1>
+        ❤️ ممكن نتزوج يا آنسة ريتال؟
+    </h1>
+
+    <img src="image1.jpeg" class="photo">
+
+    <div class="buttons">
+
+        <button id="yes">
+            Yes
+        </button>
+
+        <button id="no">
+            No
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- الصفحة الثانية -->
+
+<div class="page" id="page2">
+
+    <h1>
+        ❤️ بقيتي ليا رسمي خلاصصصصصص ❤️
+    </h1>
+
+    <div class="heart">
+        ❤️
+    </div>
+
+    <img src="image2.jpeg" class="photo">
+
+</div>
+
+
+
+<script>
+
+let yes = document.getElementById("yes");
+let no = document.getElementById("no");
+
+let page1 = document.getElementById("page1");
+let page2 = document.getElementById("page2");
+
+let size = 1;
+
+
+no.addEventListener("click", function() {
+
+    size += 0.35;
+
+    yes.style.transform = "scale(" + size + ")";
+
+});
+
+
+yes.addEventListener("click", function() {
+
+    page1.style.display = "none";
+
+    page2.style.display = "flex";
+
+});
+
+</script>
+
+
+</body>
+</html>
